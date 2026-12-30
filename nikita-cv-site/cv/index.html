@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nikita Veltishchev CV</title>
+<meta name="description" content="Nikita Veltishchev, lead content and narrative game designer. Merge Hotel Empire, Dawn of Zombies: Survival, Merge Adventure, Dream Bay.">
+<meta property="og:title" content="Nikita Veltishchev, lead content and narrative game designer">
+<meta property="og:description" content="8 years in game development: experience, projects and skills.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&display=swap">
+<style>
+/* Palette comes from the portrait: sky, sea, sand, plus coral */
+:root{color-scheme:light;--ink:#0d2140;--soft:#42546f;--deep:#0d2c4d;--sea:#1d7288;--sand:#fbe3b8;--sky:#dcebf8;--coral:#d93a2f;--line:#d5dee9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Rubik,"Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2,h3{line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+.w{max-width:1240px;margin-inline:auto;padding-inline:clamp(18px,4vw,44px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;background:linear-gradient(#7ba0cf 0,#8bb1d9 25%,#a5c3de 51%,#b9cddc 66%,#c6d5dd 79.2%,#5e93a9 79.4%,#6a8a9b 90%,#6d8492 100%)}
+.hero img{position:absolute;left:min(0px,(100vw - 1500px)*.12);top:0;height:100%;width:auto;max-width:none;-webkit-mask:linear-gradient(90deg,#000 62%,transparent 96%);mask:linear-gradient(90deg,#000 62%,transparent 96%)}
+.hero .w{position:relative;height:clamp(500px,46vw,620px)}
+.id{position:absolute;right:clamp(18px,4vw,44px);top:9%;width:min(54%,620px)}
+.id h1{font-size:clamp(42px,6.3vw,84px);font-weight:750;line-height:.98;letter-spacing:-.03em}
+.id .role{font-size:clamp(19px,2vw,25px);font-weight:600;line-height:1.25;margin-top:18px}
+.id .lead{font-size:clamp(16px,1.35vw,18px);margin-top:12px;max-width:34em}
+.reach{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;font-size:16px;font-weight:550}
+.reach>*{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:#fff;text-decoration:none}
+.reach a:first-child{background:var(--ink);color:#fff}.reach a:hover{background:var(--sea);color:#fff}
+@media screen and (max-width:820px){
+ .hero{background:linear-gradient(#7ba0cf 0,#7ba0cf 45%,#8bb1d9)}
+ .hero .w{height:auto;padding-block:28px 32px}
+ .id{position:static;width:auto}
+ .hero img{position:relative;display:block;height:auto;width:124%;left:-6%;margin-top:-14px;-webkit-mask:linear-gradient(transparent,#000 16%);mask:linear-gradient(transparent,#000 16%)}
+}
+</style>
+<header class="hero">
+  <img src="nikita.jpg" width="1660" height="940" alt="Nikita Veltishchev in sunglasses and a white T-shirt by the sea">
+  <div class="w"><div class="id">
+    <h1>Nikita Veltishchev</h1>
+    <p class="role">Lead content and narrative game designer</p>
+    <p class="lead">8 years in game development, from the first concept to live operations, with the last 3+ years in merge games. At Moon Active I lead meta-content production on Merge Hotel Empire, Merge Adventure and Dream Bay. Based in Haifa, Israel.</p>
+    <div class="reach">
+      <a href="mailto:nveltishchev@gmail.com">nveltishchev@gmail.com</a>
+      <a href="tel:+972533218383">+972 53 321 8383</a>
+      <a href="https://www.linkedin.com/in/nikitaveltishchev-2972aa25b">LinkedIn</a>
+    </div>
+  </div></div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);padding-top:14px}
+nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;min-height:54px;padding:0 clamp(15px,2.4vw,30px);border:0;border-radius:14px 14px 0 0;background:none;color:#d6e6f5;font:600 clamp(16px,1.6vw,19px)/1 Rubik,"Trebuchet MS",sans-serif;cursor:pointer}
+nav button:hover{background:#1c4169;color:#fff}
+nav button[aria-selected=true]{background:#fff;color:var(--ink)}
+nav button:focus-visible{outline-offset:-5px}
+main{padding-block:clamp(26px,3.4vw,46px) clamp(48px,6vw,84px)}
+section[hidden]{display:none}
+section:focus{outline:0}
+.pt{display:none}
+</style>
+<nav><div class="w" role="tablist" aria-label="CV sections">
+  <button role="tab" id="t-experience" aria-controls="p-experience" aria-selected="true">Experience</button>
+  <button role="tab" id="t-projects" aria-controls="p-projects" aria-selected="false" tabindex="-1">Projects</button>
+  <button role="tab" id="t-skills" aria-controls="p-skills" aria-selected="false" tabindex="-1">Skills</button>
+  <button role="tab" id="t-about" aria-controls="p-about" aria-selected="false" tabindex="-1">About</button>
+</div></nav>
+
+<!-- .pt: tab links for the printed PDF only -->
+<div class="pt top"><a href="#p-experience" class="on">Experience</a><a href="#p-projects">Projects</a><a href="#p-skills">Skills</a><a href="#p-about">About</a></div>
+<main class="w">
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px clamp(24px,4vw,64px);padding-block:clamp(24px,3vw,38px);border-top:2px solid var(--line)}
+.job:first-child{border:0;padding-top:4px}
+.job .logo{display:block;width:126px;height:72px;border-radius:12px;border:1px solid var(--line);margin-bottom:14px}
+.job h2{font-size:clamp(26px,2.6vw,36px);font-weight:700}
+.job .when{color:var(--soft);margin-top:8px}
+.job h3{font-size:clamp(20px,1.7vw,23px);font-weight:650;line-height:1.25}
+.job ul{max-width:44em}
+@media(max-width:720px){.job{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style>
+<section role="tabpanel" id="p-experience" aria-labelledby="t-experience">
+<div class="job"><div><img class="logo" src="logo-moon-active.png" width="480" height="274" alt=""><h2>Moon Active</h2><p class="when">June 2025 to present<br>Tel Aviv, Israel</p></div><div><h3>Lead Content Game Designer</h3><ul>
+<li>Continued with Merge Hotel Empire and Merge Adventure after they moved from GreenPixel</li>
+<li>Lead the meta-content production department and expedition events end to end</li>
+<li>Lead Game Designer on Dream Bay, from initial concept through release and live operations</li>
+<li>Replaced manual creation of isometric assets and 2D art with generation in Codex</li>
+<li>Automated the import of art into the editor via MCP</li>
+<li>Oversee the expedition editor and write GDDs for expedition features</li>
+<li>Develop project narratives and set up quests, cutscenes and in-game story content</li></ul></div></div>
+<div class="job"><div><img class="logo" src="logo-greenpixel.png" width="480" height="274" alt=""><h2>GreenPixel</h2><p class="when">December 2023 to July 2025<br>Cyprus</p></div><div><h3>Lead Content and Narrative Game Designer</h3><ul>
+<li>Led the meta-content production department on Merge Hotel Empire and Merge Adventure</li>
+<li>Scoped and assigned expedition tasks; supervised game design, art and assembly</li>
+<li>Oversaw the expedition editor and set up streamlined production processes</li>
+<li>Supervised level designers, level artists and technical designers</li>
+<li>Wrote GDDs for expedition features and specs for outsourcing teams</li>
+<li>Developed project narratives, quests and cutscenes</li>
+<li>Brought AI tools into production pipelines</li></ul></div></div>
+<div class="job"><div><img class="logo" src="logo-easybrain.png" width="480" height="274" alt=""><h2>Easybrain</h2><p class="when">August 2023 to January 2024<br>Limassol, Cyprus</p></div><div><h3>Narrative Designer</h3><ul>
+<li>Developed narrative event concepts for hyper-casual games for 2024</li>
+<li>Wrote short stories and copy for in-game events</li>
+<li>Prepared technical specs for events and briefs for the art team</li></ul></div></div>
+<div class="job"><div><img class="logo" src="logo-royal-ark.png" width="480" height="274" alt=""><h2>Royal Ark</h2><p class="when">May 2019 to September 2022<br>Limassol, Cyprus</p></div><div><h3>Lead Narrative Designer</h3><ul>
+<li>Led a narrative department of 12 people on Dawn of Zombies: Survival</li>
+<li>Hired new team members and mentored junior writers</li>
+<li>Designed and approved quest chains; oversaw their assembly and configuration</li>
+<li>Controlled implementation, localization and QA pipelines for all narrative content</li>
+<li>Assigned and reviewed narrative tasks across engineering, art and game design</li>
+<li>Oversaw narrative events; wrote key dialogues and in-game notes</li></ul></div></div>
+<div class="job"><div><img class="logo" src="logo-try-hard.png" width="480" height="274" alt=""><h2>Try Hard Games</h2><p class="when">February 2019 to June 2019<br>Rostov, Russia</p></div><div><h3>Narrative Designer</h3><ul>
+<li>Wrote the main storyline, main and side quests, and dialogues for Wasteland Punk, a post-apocalyptic RPG</li>
+<li>Reviewed and approved concepts and reference boards for locations and characters</li>
+<li>Assigned tasks to the game design and art departments</li></ul></div></div>
+<div class="job"><div><h2>Greenolor Studio</h2><p class="when">January 2019 to June 2019<br>Moscow, Russia</p></div><div><h3>Narrative Designer, contract</h3><ul>
+<li>Wrote the main storyline, side quests and dialogues for Magicians Legacy</li>
+<li>Developed concepts and reference lists for units, locations and artifacts</li>
+<li>Created technical specs for new enemy mechanics and UI</li>
+<li>Approved art assets; assigned tasks to engineering and art</li></ul></div></div>
+</section>
+
+<style>
+.pr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(18px,2.2vw,28px)}
+.pr article{grid-column:span 2;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--c,var(--sky))}
+.pr .pic{display:block;object-fit:cover;width:100%;height:auto;aspect-ratio:8/4.4}
+.pr .big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.pr .big .pic{height:100%;aspect-ratio:auto;min-height:380px}
+.pr .half{grid-column:span 3}
+.tx{padding:clamp(20px,2.4vw,34px);display:flex;flex-direction:column;flex:1}
+.yr{font-size:clamp(28px,3vw,40px);font-weight:750;letter-spacing:-.025em;line-height:1;color:var(--coral)}
+.yr small{display:block;font-size:15px;font-weight:500;letter-spacing:0;color:var(--soft);margin-top:7px;line-height:1.3}
+.tx h2{font-size:clamp(24px,2.3vw,32px);font-weight:700;margin-top:18px}
+.tx .r{font-weight:600;margin-top:6px}
+.tx .d{color:var(--soft);margin-top:10px}
+.tx ul,.job ul{padding-left:1.1em;margin-top:12px}
+.tx li+li,.job li+li{margin-top:5px}
+li::marker{color:var(--coral)}
+.go{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;margin-top:18px;padding:0 20px;border-radius:12px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;text-decoration:none}
+.go:hover{background:var(--sea)}
+@media(max-width:820px){.pr .big{display:flex}.pr .big .pic{min-height:0;height:auto;aspect-ratio:8/4.4}}
+@media screen and (max-width:960px){.pr article:not(.big){grid-column:span 3}.pr article:last-child{grid-column:1/-1}}
+@media screen and (max-width:620px){.pr{display:flex;flex-direction:column}}
+</style>
+<section role="tabpanel" id="p-projects" aria-labelledby="t-projects" class="pr">
+<div class="pt next"><a href="#p-experience">Experience</a><a href="#p-projects" class="on">Projects</a><a href="#p-skills">Skills</a><a href="#p-about">About</a></div>
+
+<article class="half" style="--c:#fce6ea">
+<img class="pic" src="merge-hotel.jpg" width="787" height="419" alt="Merge Hotel key art: a woman reading in a park next to a corgi" style="object-position:60% 10%">
+<div class="tx">
+  <p class="yr"><span data-from="2023-12">3 years</span><small>December 2023 to present</small></p>
+  <h2>Merge Hotel Empire</h2>
+  <p class="r">Lead Content Game Designer, GreenPixel, then Moon Active</p>
+  <p class="d">Merge game about turning a dusty manor into a luxury hotel. 10M+ downloads on Google Play, rated 4.6.</p>
+  <ul><li>Lead meta-content production and expedition events end to end</li><li>Supervise game design, art and assembly of expeditions</li><li>Develop narrative, quests and cutscenes</li></ul>
+  <a class="go" aria-label="Merge Hotel Empire on Google Play" href="https://play.google.com/store/apps/details?id=puzzle.merge.hotel.empire">View on Google Play</a>
+</div>
+</article>
+
+<article class="half" style="--c:#e9e6ef">
+<img class="pic" src="dawn-of-zombies.jpg" width="792" height="392" alt="Dawn of Zombies gameplay: setting up a workbench in a shelter" style="object-position:52% 50%">
+<div class="tx">
+  <p class="yr">3.5 years<small>May 2019 to September 2022</small></p>
+  <h2>Dawn of Zombies: Survival</h2>
+  <p class="r">Lead Narrative Designer, Royal Ark</p>
+  <p class="d">Survival RPG with 10M+ downloads on Google Play.</p>
+  <ul><li>Built and led a narrative department of 12 people</li><li>Designed and approved quest chains for the main storyline and side quests</li><li>Controlled implementation, localization and QA of all narrative content</li><li>Wrote key dialogues and in-game notes</li></ul>
+  <a class="go" aria-label="Dawn of Zombies on Google Play" href="https://play.google.com/store/apps/details?id=com.survival.last&hl=en&gl=US">View on Google Play</a>
+</div>
+</article>
+
+<article class="half" style="--c:#dff1e4">
+<img class="pic" src="merge-adventure.jpg" width="1261" height="720" alt="Merge Adventure expedition map with a chapel, a lake and an autumn forest" style="object-position:50% 50%">
+<div class="tx">
+  <p class="yr"><span data-from="2023-12">3 years</span><small>December 2023 to present</small></p>
+  <h2>Merge Adventure</h2>
+  <p class="r">Lead Content Game Designer, GreenPixel, then Moon Active</p>
+  <p class="d">Story-driven merge game set on a mysterious archipelago. 1M+ downloads on Google Play, rated 4.6.</p>
+  <ul><li>Run the expedition editor and its production process</li><li>Write GDDs for expedition features</li><li>Develop narrative, quests and cutscenes</li></ul>
+  <a class="go" aria-label="Merge Adventure on Google Play" href="https://play.google.com/store/apps/details?id=puzzle.merge.adventure">View on Google Play</a>
+</div>
+</article>
+
+<article class="half" style="--c:#fdebd0">
+<img class="pic" src="dream-bay.jpg" width="792" height="424" alt="Dream Bay key art: two girls and a corgi in a snowy yard" style="object-position:72% 8%">
+<div class="tx">
+  <p class="yr"><span data-from="2025-06">1.5 years</span><small>June 2025 to present</small></p>
+  <h2>Dream Bay</h2>
+  <p class="r">Lead Game Designer, Moon Active</p>
+  <p class="d">Merge game about rebuilding a storm-hit island resort. Out on the App Store since September 2026, rated 4.8.</p>
+  <ul><li>Led the design from initial concept through release and live operations</li><li>Drove the meta-game, new core gameplay and an updated suite of in-game events</li><li>Bridged the Israeli and Russian-speaking teams</li></ul>
+  <a class="go" aria-label="Dream Bay on Google Play" href="https://play.google.com/store/apps/details?id=com.moonactive.dreambay">View on Google Play</a>
+</div>
+</article>
+
+<div class="pt next"><a href="#p-experience">Experience</a><a href="#p-projects" class="on">Projects</a><a href="#p-skills">Skills</a><a href="#p-about">About</a></div>
+<article style="--c:#fde4e1">
+<svg class="pic" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path fill="#f2857a" d="M0 0h800v440H0z"/><path fill="#e06a62" d="M0 330q200-60 400 0t400 0v110H0z"/>
+  <rect x="158" y="52" width="500" height="354" rx="26" fill="#b8453f"/><rect x="150" y="42" width="500" height="354" rx="26" fill="#fff8ee"/>
+  <path fill="#0d2c4d" d="M176 42h448a26 26 0 0 1 26 26v32H150V68a26 26 0 0 1 26-26z"/>
+  <text x="400" y="82" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="700" font-size="30" fill="#fff">2024 events</text>
+  <g fill="#9db7cf"><rect x="226" y="26" width="16" height="36" rx="8"/><rect x="558" y="26" width="16" height="36" rx="8"/></g>
+  <g fill="#cfe5f7"><rect x="174" y="118" width="104" height="80" rx="14"/></g><rect x="290" y="118" width="104" height="80" rx="14" fill="#ffd3d8"/><rect x="406" y="118" width="104" height="80" rx="14" fill="#d9f0c8"/><rect x="522" y="118" width="104" height="80" rx="14" fill="#fff0b8"/>
+  <rect x="174" y="208" width="104" height="80" rx="14" fill="#ffdff0"/><rect x="290" y="208" width="104" height="80" rx="14" fill="#c7eef0"/><rect x="406" y="208" width="104" height="80" rx="14" fill="#ffe1ab"/><rect x="522" y="208" width="104" height="80" rx="14" fill="#cdeedd"/>
+  <rect x="174" y="298" width="104" height="80" rx="14" fill="#f8d2a8"/><rect x="290" y="298" width="104" height="80" rx="14" fill="#ddd0f2"/><rect x="406" y="298" width="104" height="80" rx="14" fill="#ecd9c0"/><rect x="522" y="298" width="104" height="80" rx="14" fill="#cfe5f7"/>
+  <g stroke="#3d86c6" stroke-width="6" stroke-linecap="round"><path d="M226 134v48M205 146l42 24M247 146l-42 24"/></g>
+  <path fill="#e2445c" d="M342 184q-34-22-24-42 12-16 24 2 12-18 24-2 10 20-24 42z"/>
+  <path stroke="#3b8f4a" stroke-width="6" stroke-linecap="round" d="M458 184v-30"/><path fill="#3b8f4a" d="M458 164q-28 4-30-22 28-2 30 22zM458 156q2-28 32-24 0 24-32 24z"/>
+  <path fill="#f08a24" d="M574 132q24 26 20 40-6 16-20 16t-20-16q-4-14 20-40z"/><path fill="none" stroke="#fff" stroke-width="5" d="M555 164l10-8 9 8 9-8 10 8"/>
+  <g fill="#e2609c"><circle cx="226" cy="232" r="11"/><circle cx="242" cy="244" r="11"/><circle cx="236" cy="262" r="11"/><circle cx="216" cy="262" r="11"/><circle cx="210" cy="244" r="11"/></g><circle cx="226" cy="249" r="9" fill="#ffd34d"/>
+  <path fill="none" stroke="#17899a" stroke-width="7" stroke-linecap="round" d="M310 238q8-12 16 0t16 0 16 0 16 0M310 258q8-12 16 0t16 0 16 0 16 0"/>
+  <circle cx="458" cy="248" r="16" fill="#f0a020"/><g stroke="#f0a020" stroke-width="6" stroke-linecap="round"><path d="M458 218v5M458 273v5M428 248h5M483 248h5M437 227l3 3M476 266l3 3M437 269l3-3M476 230l3-3"/></g>
+  <path fill="#e2445c" d="M544 232h60q0 40-30 40t-30-40z"/><path fill="#fff" d="M544 232h60v7h-60z"/><g fill="#0d2140"><circle cx="562" cy="250" r="3"/><circle cx="574" cy="257" r="3"/><circle cx="586" cy="249" r="3"/></g>
+  <path fill="#d1622b" d="M226 312q26 10 22 34-10 16-22 14-12 2-22-14-4-24 22-34z"/><path stroke="#8c3b14" stroke-width="5" stroke-linecap="round" d="M226 326v42"/>
+  <g fill="#ee7f22"><ellipse cx="342" cy="342" rx="30" ry="22"/></g><path fill="#4b8a3a" d="M338 312h9v12h-9z"/><path fill="#4a2350" d="M326 338l6-9 6 9zM346 338l6-9 6 9zM326 346h32q-6 11-16 11t-16-11z"/>
+  <path fill="#8d5a34" d="M430 350q0-26 28-26t28 26z"/><path fill="#fff" d="M424 350h68q-4 12-16 12h-36q-12 0-16-12z"/>
+  <path fill="#e2445c" d="M550 332h48v36h-48z"/><path fill="#b52f45" d="M546 322h56v12h-56z"/><path fill="#ffd34d" d="M569 322h10v46h-10z"/><path fill="none" stroke="#ffd34d" stroke-width="5" d="M574 322q-18-18-20-4t20 4q18-18 20-4t-20 4"/>
+</svg>
+<div class="tx">
+  <p class="yr">6 months<small>August 2023 to January 2024</small></p>
+  <h2>Narrative events for hyper-casual games</h2>
+  <p class="r">Narrative Designer, Easybrain</p>
+  <ul><li>Developed event concepts for the 2024 calendar year</li><li>Wrote short stories and copy for in-game events</li><li>Prepared technical specs and art briefs</li></ul>
+</div>
+</article>
+
+<article style="--c:#fbe9d3">
+<img class="pic" src="wasteland-punk.jpg" width="878" height="506" alt="Wasteland Punk art: a long-haired gunslinger in a red cloak and an armour upgrade screen" style="object-position:50% 0%">
+<div class="tx">
+  <p class="yr">5 months<small>February 2019 to June 2019</small></p>
+  <h2>Wasteland Punk</h2>
+  <p class="r">Narrative Designer, Try Hard Games</p>
+  <p class="d">Turn-based mobile party RPG in a post-apocalyptic world.</p>
+  <ul><li>Wrote the main storyline, main and side quests, and dialogues</li><li>Approved concepts and reference boards for locations and characters</li><li>Set tasks for the game design and art departments</li></ul>
+  <a class="go" aria-label="Wasteland Punk on Google Play" href="https://play.google.com/store/apps/details?id=dev.tryhardgames.wastelandpunk">View on Google Play</a>
+</div>
+</article>
+
+<article style="--c:#e2e6f7">
+<img class="pic" src="magicians-legacy.jpg" width="1440" height="810" alt="Magicians Legacy gameplay: a turn-based battle on a hex field" style="object-position:50% 50%">
+<div class="tx">
+  <p class="yr">6 months<small>January 2019 to June 2019</small></p>
+  <h2>Magicians Legacy</h2>
+  <p class="r">Narrative Designer on contract, Greenolor Studio</p>
+  <p class="d">Turn-based fantasy strategy for PC, announced on Steam.</p>
+  <ul><li>Wrote the main storyline, side quests and dialogues</li><li>Developed concepts for units, locations and artifacts</li><li>Specified new enemy mechanics and UI</li></ul>
+  <a class="go" aria-label="Magicians Legacy on Steam" href="https://store.steampowered.com/app/1173170/Magicians_Legacy/">View on Steam</a>
+</div>
+</article>
+</section>
+
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.sk .g{grid-column:span 2;border-radius:22px;padding:clamp(22px,2.4vw,32px);background:var(--c)}
+.sk .w3{grid-column:span 3}
+.sk h2{font-size:clamp(24px,2.3vw,32px);font-weight:700}
+.sk ul{list-style:none;margin-top:14px;font-size:18px;line-height:1.35}
+.sk li+li{margin-top:9px}
+.sk .hot{color:#fff}
+@media(max-width:820px){.sk .g{grid-column:span 3}.sk .g:last-child{grid-column:1/-1}}
+@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}.sk .g,.sk .g:last-child{grid-column:1/-1}}
+</style>
+<section role="tabpanel" id="p-skills" aria-labelledby="t-skills" class="sk">
+<div class="pt"><a href="#p-experience">Experience</a><a href="#p-projects">Projects</a><a href="#p-skills" class="on">Skills</a><a href="#p-about" class="on">About</a></div>
+<div class="g w3" style="--c:var(--sky)"><h2>Game design</h2><ul><li>Meta-game and core gameplay</li><li>Live-ops events and event suites</li><li>Expeditions and scalable meta-systems</li><li>Game design documents</li></ul></div>
+<div class="g w3" style="--c:var(--sand)"><h2>Narrative</h2><ul><li>Storylines and narrative architecture</li><li>Main and side quest chains</li><li>Dialogues, cutscenes, in-game notes</li><li>Event stories and copy</li></ul></div>
+<div class="g" style="--c:#dff1e4"><h2>Production</h2><ul><li>Expedition editor and content assembly</li><li>Technical specs and art briefs</li><li>Outsourcing</li><li>Localization and QA pipelines</li></ul></div>
+<div class="g" style="--c:#fde4e1"><h2>Leadership</h2><ul><li>Department of 12 people</li><li>Hiring and mentoring</li><li>Task scoping and review across design, art, development and QA</li><li>Distributed international teams</li></ul></div>
+<div class="g hot" style="--c:var(--deep)"><h2>AI in production</h2><ul><li>2D and isometric art generation in Codex</li><li>Automated art import into the editor via MCP</li><li>AI tools in game production pipelines</li></ul></div>
+</section>
+
+<style>
+.lg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.lg div{border-radius:22px;padding:clamp(20px,2.4vw,32px);background:var(--c)}
+.lg b{display:block;font-size:clamp(30px,4.4vw,56px);font-weight:750;line-height:1.1;letter-spacing:-.02em}
+.lg span{display:block;margin-top:10px;font-size:18px;font-weight:550}
+.ab{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,5vw,80px);margin-top:clamp(28px,3.6vw,48px)}
+.ab h2{font-size:clamp(24px,2.3vw,32px);font-weight:700;margin-bottom:12px}
+.ab p{max-width:38em}.ab p+p{margin-top:12px}
+@media(max-width:720px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.lg{grid-template-columns:minmax(0,1fr)}.lg div{display:flex;justify-content:space-between;align-items:baseline}}
+</style>
+<section role="tabpanel" id="p-about" aria-labelledby="t-about">
+<div class="lg"><div style="--c:var(--sand)"><b lang="ru">Русский</b><span>Russian, native</span></div><div style="--c:var(--sky)"><b>English</b><span>B2</span></div><div style="--c:#dff1e4"><b lang="he">עברית</b><span>Hebrew, A1</span></div></div>
+<div class="ab"><div><h2>How I work</h2><p>I turn creative vision into structured, player-first processes, from quest chains for a survival RPG to meta-systems for casual games.</p><p>At Moon Active I connected Israeli and Russian-speaking teams on one project. Before that I worked with studios in Cyprus and Russia.</p></div>
+<div><h2>Education</h2><p><strong>Higher School of Economics</strong><br>Law, 2010 to 2015</p></div></div>
+</section>
+</main>
+
+<style>
+footer{background:var(--deep);color:#fff;padding-block:clamp(28px,3.4vw,46px)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 40px}
+footer a.m{font-size:clamp(21px,3vw,38px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}
+footer span{display:flex;flex-wrap:wrap;gap:4px 24px}footer span a{display:inline-flex;align-items:center;min-height:44px}
+@page{size:A4;margin:0}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:12.5px}nav,footer{display:none}
+ section[hidden]{display:block!important}section.pr[hidden],section.pr,section.sk{display:grid!important}
+ .pt{display:flex;align-self:start;gap:3px;grid-column:1/-1;margin:0 -34px 10px;padding:9px 34px 0;background:var(--deep)}
+ .pt a{padding:9px 17px 10px;border-radius:9px 9px 0 0;color:#d6e6f5;font-size:13px;font-weight:600;line-height:1;text-decoration:none}.pt a.on{background:#fff;color:var(--ink)}
+ .pt.top{margin:0}.pt.next{break-before:page}.pt.next,#p-skills .pt{margin-top:0;margin-bottom:10px}
+ .hero .w{height:216px}.hero img{left:0}.id{width:54%;top:5%}.id .role{margin-top:9px}.id .lead{margin-top:7px;line-height:1.45}.id h1{font-size:42px}.id .role{font-size:17px}.id .lead{font-size:13px}.reach{margin-top:7px;gap:6px}.reach>*{min-height:26px;padding:0 10px;font-size:12px;border-radius:7px}
+ main{padding:12px 34px 0}
+ .pr{gap:12px}.pr article{break-inside:avoid;border-radius:12px}
+ .pr .big{display:grid!important;grid-template-columns:1fr 1.25fr}.pr .big .pic{min-height:0;height:100%;aspect-ratio:auto}.pr .pic{aspect-ratio:8/4.6}.pr .half .pic{aspect-ratio:8/4.3}
+ .tx{padding:12px 16px}.yr{font-size:21px}.yr small{font-size:11.5px;margin-top:3px}.tx h2{font-size:18px;margin-top:8px}.tx .r{margin-top:3px}.tx .d{margin-top:5px}.tx ul,.job ul{margin-top:6px}.tx li+li,.job li+li{margin-top:1px}
+ .go{min-height:26px;padding:0 12px;font-size:12px;margin-top:8px;border-radius:7px}
+ 
+ .job{grid-template-columns:172px 1fr;font-size:12px;padding-block:7px;line-height:1.36;break-inside:avoid;border-top-width:1px;gap:4px 18px}.job ul{max-width:none}.job .logo{width:52px;height:30px;border-radius:5px;margin:1px 0 4px}.job h2{font-size:19px}.job h3{font-size:15px}.job .when{margin-top:3px}
+ #p-skills{break-before:page;grid-template-columns:repeat(6,1fr);gap:12px}.sk .g,.sk .g:last-child{grid-column:span 2!important}.sk .w3{grid-column:span 3!important}.sk .g{border-radius:12px;padding:16px}.sk h2,.ab h2{font-size:19px}.sk ul{font-size:13px;margin-top:8px}.sk li+li{margin-top:5px}
+ .lg{margin-top:22px;gap:12px;grid-template-columns:repeat(3,1fr)}.lg div{display:block;border-radius:12px;padding:16px}.lg b{font-size:28px}.lg span{font-size:13px;margin-top:4px}
+ .ab{grid-template-columns:1.5fr 1fr;margin-top:24px}
+}
+</style>
+<footer><div class="w"><a class="m" href="mailto:nveltishchev@gmail.com">nveltishchev@gmail.com</a><span><a href="tel:+972533218383">+972 53 321 8383</a><a href="https://www.linkedin.com/in/nikitaveltishchev-2972aa25b">LinkedIn</a></span></div></footer>
+
+<script>
+{
+  // Time on projects still running, rounded to half a year
+  for(const e of document.querySelectorAll('[data-from]')){
+    const [Y,M]=e.dataset.from.split('-').map(Number),d=new Date(),m=(d.getFullYear()-Y)*12+d.getMonth()+1-M+1;
+    e.textContent=Math.round(m/6)/2+' years';
+  }
+
+  const tabs=[...document.querySelectorAll('[role=tab]')],nav=document.querySelector('nav'),name=t=>t.id.slice(2);
+  const show=(t,jump)=>{
+    for(const b of tabs){const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on}
+    if(jump){const top=document.querySelector('.hero').offsetHeight;if(scrollY>top)scrollTo(0,top)}
+  };
+  const go=t=>{show(t,true);if(location.hash.slice(1)!==name(t))location.hash=name(t)};
+  const read=()=>{const t=tabs.find(t=>name(t)===location.hash.slice(1));if(t)show(t)};
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>go(t));
+    t.addEventListener('keydown',e=>{
+      const n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+      if(n===undefined)return;
+      e.preventDefault();const b=tabs[(n+tabs.length)%tabs.length];b.focus();go(b);
+    });
+  });
+  addEventListener('hashchange',read);show(tabs[0]);read();
+}
+</script>
+</body>
+</html>
